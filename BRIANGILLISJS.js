@@ -85,6 +85,22 @@ function showSlides(n) {
     dots[slideIndex-1].className += " active";
     captionText.innerHTML = dots[slideIndex-1].alt;
   }
-
-
 }
+
+document.getElementById("header").innerHTML =
+    `    <div>
+        <div class="imgbox">
+            <a href="index.html"><img class="center-fit" src="images/header.jpg"></a>
+        </div>
+        <hr>
+
+        <div class="menu">
+            <button onClick="window.location.reload();">Refresh Page</button>
+            <a href="index.html" ><img class="menuoption" src="images/mnu-home.jpeg"></a>
+            <a href="JokePad.html" ><img class="menuoption" src="images/mnu-JokePad.jpeg"></a>
+            <a href="comics.html" ><img class="menuoption" src="images/mnu-comics.jpeg"></a>
+            <a href="https://billisgrian.etsy.com" target="_blank"><img class="menuoption" src="images/mnu-postcards.jpeg"></a>
+            <a href="#about" ><img class="menuoption" src="images/mnu-About.jpeg"></a>
+        </div>
+        <hr>
+    </div>`;

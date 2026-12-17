@@ -22,7 +22,7 @@
         <h1>Image Grid</h1>
         <p>Click on the buttons to change the grid view.</p>
         <button class="gridBtn" onclick="one()">1</button>
-        <button class="gridBtn gridActive" onclick="two()">2</button>
+        <button class="gridBtn active" onclick="two()">2</button>
         <button class="gridBtn" onclick="four()">4</button>
     </div>
     <div class="gridrow">
@@ -95,9 +95,9 @@
         var btns = header.getElementsByClassName("gridBtn");
         for (var i = 0; i < btns.length; i++) {
           btns[i].addEventListener("click", function() {
-            var current = document.getElementsByClassName("gridActive");
-            current[0].className = current[0].className.replace(" gridActive", "");
-            this.className += " gridActive";
+            var current = document.getElementsByClassName("active");
+            current[0].className = current[0].className.replace(" active", "");
+            this.className += " active";
           });
         }
         document.getElementById("header").innerHTML =

@@ -318,3 +318,21 @@ body {
     display: table;
     clear: both;
 }
+/* Style the buttons */
+.gridBtn {
+    border: none;
+    outline: none;
+    padding: 10px 16px;
+    background-color: #f1f1f1;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .gridBtn:hover {
+    background-color: #ddd;
+  }
+  
+  .gridBtn.active {
+    background-color: #666;
+    color: white;
+  }

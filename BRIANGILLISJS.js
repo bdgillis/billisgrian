@@ -41,6 +41,14 @@ document.getElementById("header").innerHTML =
             <a href="comics.html" ><img class="menuoption" src="images/mnu-comics.jpeg"></a>
             <a href="https://billisgrian.etsy.com" target="_blank"><img class="menuoption" src="images/mnu-postcards.jpeg"></a>
             <a href="about.html" ><img class="menuoption" src="images/mnu-About.jpeg"></a>
+            <div class="dropdown">
+                <a class="dropbtn" href="about.html" ><img class="menuoption" src="images/mnu-About.jpeg"></a>
+                <div class="dropdown-content" style="left:0;">
+                    <a href="#">Link 1</a>
+                    <a href="#">Link 2</a>
+                    <a href="#">Link 3</a>
+                </div>
+            </div>
         </div>
         <hr>
     </div>`;
